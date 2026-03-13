@@ -1,0 +1,95 @@
+/*
+https://en.wikipedia.org/wiki/Web_colors
+https://fonts.google.com/
+*/
+
+* { padding: 0; margin: 0; }
+
+body { }
+
+#wrapper1, #wrapper2, #wrapper3, #wrapper4{
+
+}
+
+#wrapper1{ }
+#wrapper2{ }
+#wrapper3{ }
+#wrapper4{ }
+
+#nav_main{ }
+
+.aktiv{ }
+
+div { }
+
+header{
+
+}
+
+nav{
+
+}
+
+main{
+
+}
+
+footer{
+
+}
+
+h1{ }
+
+p{ }
+
+a{ }
+
+a:link    { }
+a:visited { }
+a:focus, a:hover { }
+a:active  { }
+		
+nav p { }
+
+table{ }
+
+ul{ }
+
+td p{ }
+
+td img{ }
+
+a.versteckt:hover {
+
+}
+a.versteckt span {
+
+}
+a.versteckt:hover span {
+
+}
+
+#anim{
+
+}
+
+#anim h1{
+
+}
+
+@keyframes fadein {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* Firefox < 16 */
+@-moz-keyframes fadein {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* Safari, Chrome and Opera > 12.1 */
+@-webkit-keyframes fadein {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
